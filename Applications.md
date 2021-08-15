@@ -1,1 +1,0 @@
-The following list below are third-party applications installed by the LBX Team: 

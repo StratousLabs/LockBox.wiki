@@ -30,3 +30,5 @@ The following list below are third-party applications installed by the LBX Team:
 
 15. **resolvconf** -  The resolvconf package comprises a simple database for run-time nameserver information and a  simple framework for notifying applications of changes in that information.  Resolvconf thus  sets  itself  up  as  the  intermediary  between  programs  that  supply  nameserver
 information and applications that use that information.
+
+16. **dconf** -  is a low-level configuration system. Its main purpose is to provide a backend to GSettings on platforms that don't already have configuration storage systems.

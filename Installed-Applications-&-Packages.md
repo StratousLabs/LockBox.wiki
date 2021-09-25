@@ -26,8 +26,6 @@ The following list below are third-party applications installed by the LBX Team:
 
 13. **btcrecover** - btcrecover is an open source Bitcoin wallet password and seed recovery tool. It is designed for the case where you already know most of your password or seed, but need assistance in trying different possible combinations.
 
-14. **GNOME Partition Editor** - GParted is a free partition editor for graphically managing your disk partitions.
-
-15. **resolvconf** -  The resolvconf package comprises a simple database for run-time nameserver information and a  simple framework for notifying applications of changes in that information.  Resolvconf thus  sets  itself  up  as  the  intermediary  between  programs  that  supply  nameserver
+14. **resolvconf** -  The resolvconf package comprises a simple database for run-time nameserver information and a  simple framework for notifying applications of changes in that information.  Resolvconf thus  sets  itself  up  as  the  intermediary  between  programs  that  supply  nameserver
 information and applications that use that information.
 

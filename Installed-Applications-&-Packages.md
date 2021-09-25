@@ -6,7 +6,7 @@ The following list below are third-party applications installed by the LBX Team:
 
 3. **Gufw Firewall** - GUFW is a graphical utility for managing Uncomplicated Firewall (UFW)
 
-4. **Gnome Feeds** - Add your favorite feeds, start reading the latest news. It’s that simple.
+4. **Opensnitch** - GNU/Linux application firewall.
 
 5. **Borg Backup** -The main goal of Borg is to provide an efficient and secure way to backup data. The data deduplication technique used makes Borg suitable for daily backups since only changes are stored. The authenticated encryption technique makes it suitable for backups to not fully trusted targets.
 
@@ -22,7 +22,7 @@ The following list below are third-party applications installed by the LBX Team:
 
 11. **Eddy** - Install, update, uninstall and view information about debian packages.
 
-12. **Opensnitch** - GNU/Linux application firewall.
+12.**Gnome Feeds** - Add your favorite feeds, start reading the latest news. It’s that simple.
 
 13. **btcrecover** - btcrecover is an open source Bitcoin wallet password and seed recovery tool. It is designed for the case where you already know most of your password or seed, but need assistance in trying different possible combinations.
 

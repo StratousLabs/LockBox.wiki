@@ -22,7 +22,7 @@ The following list below are third-party applications installed by the LBX Team:
 
 11. **Eddy** - Install, update, uninstall and view information about debian packages.
 
-12.**Gnome Feeds** - Add your favorite feeds, start reading the latest news. It’s that simple.
+12. **Gnome Feeds** - Add your favorite feeds, start reading the latest news. It’s that simple.
 
 13. **btcrecover** - btcrecover is an open source Bitcoin wallet password and seed recovery tool. It is designed for the case where you already know most of your password or seed, but need assistance in trying different possible combinations.
 

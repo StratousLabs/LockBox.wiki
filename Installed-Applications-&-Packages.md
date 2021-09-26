@@ -29,3 +29,5 @@ The following list below are third-party applications installed by the LBX Team:
 14. **resolvconf** -  The resolvconf package comprises a simple database for run-time nameserver information and a  simple framework for notifying applications of changes in that information.  Resolvconf thus  sets  itself  up  as  the  intermediary  between  programs  that  supply  nameserver
 information and applications that use that information.
 
+15. Python 3.6.9 - Python is a programming language that lets you work quicklyand integrate systems more effectively. This version is used for BTCRecover.
+

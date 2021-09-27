@@ -14,7 +14,7 @@ The following list below are third-party applications installed by the LBX Team:
 
 7. **Brave Browser** - Brave is a free and open-source web browser developed by Brave Software, Inc. based on the Chromium web browser. Brave is a privacy-focused browser, which distinguishes itself from other browsers by automatically blocking online advertisements and website trackers in its default settings.
 
-8. **LibraWolf** - A fork of Firefox, focused on privacy, security and freedom.
+8. **LibreWolf** - A fork of Firefox, focused on privacy, security and freedom.
 
 9. **Chromium** - Chromium is an open-source browser project that aims to build a safer, faster, and more stable way for all users to experience the web
 
